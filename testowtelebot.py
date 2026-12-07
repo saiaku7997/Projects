@@ -23,9 +23,9 @@ MANAGER_IDS = {
     for x in os.getenv("MANAGER_IDS", "id admin").split(",")
     if x.strip()
 }
-CHANNEL_URL = os.getenv("CHANNEL_URL", "https://t.me/your_channel")
+CHANNEL_URL = os.getenv("CHANNEL_URL", "")
 # Ссылка на чат с менеджером: https://t.me/username_менеджера
-MANAGER_CHAT_URL = os.getenv("MANAGER_CHAT_URL", "https://t.me/affe_rgb")
+MANAGER_CHAT_URL = os.getenv("MANAGER_CHAT_URL", "")
 DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "shop.db")
 # Точка внутри названия склеивает слова в один вкус: Cherry.Blackberry -> CherryBlackberry
 # Хочешь, чтобы вместо точки был пробел (Cherry Blackberry), поставь " "
